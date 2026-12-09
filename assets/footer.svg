@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 120" width="1000" height="120" role="img" aria-label="while (true) { aprender(); construir(); automatizar(); }">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b18"/>
+      <stop offset=".5" stop-color="#0c1530"/>
+      <stop offset="1" stop-color="#150d33"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1000" height="120" rx="16"/></clipPath>
+  </defs>
+
+  <style>
+    .mono{font-family:'Cascadia Code','JetBrains Mono','Fira Code',Consolas,Menlo,Monaco,'DejaVu Sans Mono','Liberation Mono',monospace;font-size:14px}
+    .kw{fill:#c4b5fd}
+    .fn{fill:#7dd3fc}
+    .pn{fill:#8ea2c8}
+    @keyframes slide{to{transform:translateX(-500px)}}
+    .w{animation:slide linear infinite}
+    .w1{animation-duration:14s}
+    .w2{animation-duration:22s}
+    .w3{animation-duration:31s}
+    @media (prefers-reduced-motion:reduce){.w{animation:none}}
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="120" fill="url(#bg)"/>
+    <path class="w w3" d="M0 74Q125 48 250 74T500 74T750 74T1000 74T1250 74T1500 74V120H0Z" fill="url(#wave)" opacity=".16"/>
+    <path class="w w2" d="M0 86Q125 64 250 86T500 86T750 86T1000 86T1250 86T1500 86V120H0Z" fill="url(#wave)" opacity=".26"/>
+    <path class="w w1" d="M0 98Q125 82 250 98T500 98T750 98T1000 98T1250 98T1500 98V120H0Z" fill="url(#wave)" opacity=".42"/>
+    <text class="mono" x="500" y="44" text-anchor="middle">
+      <tspan class="kw">while</tspan><tspan class="pn"> (</tspan><tspan class="kw">true</tspan><tspan class="pn">) { </tspan><tspan class="fn">aprender</tspan><tspan class="pn">(); </tspan><tspan class="fn">construir</tspan><tspan class="pn">(); </tspan><tspan class="fn">automatizar</tspan><tspan class="pn">(); }</tspan>
+    </text>
+  </g>
+</svg>
